@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">ClosetPlanner</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">My Closet</string>
+    <string name="nav_header_subtitle">Organize your wardrobe</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_transform">My Closet</string>
+    <string name="menu_reflow">Add Item</string>
+    <string name="menu_slideshow">My Outfits</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="fab_content_description">Add new clothing item</string>
+    <string name="image_view_item_transform_content_description">Clothing item image</string>
+
+    <!-- Closet Screen -->
+    <string name="closet_empty">Your closet is empty. Add your first item!</string>
+    <string name="filter">Filter</string>
+    <string name="category_all">All Categories</string>
+
+    <!-- Add Item Screen -->
+    <string name="add_item_title">Add Clothing Item</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_from_gallery">Choose from Gallery</string>
+    <string name="item_name">Item Name (Optional)</string>
+    <string name="item_name_hint">E.g., Blue Denim Jacket</string>
+    <string name="category">Category (Optional)</string>
+    <string name="subcategory">Subcategory (Optional)</string>
+    <string name="primary_color">Primary Color (Optional)</string>
+    <string name="season">Season (Optional)</string>
+    <string name="occasion">Occasion (Optional)</string>
+    <string name="brand">Brand (Optional)</string>
+    <string name="notes">Notes (Optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="select_image">Select Image (Optional)</string>
+    <string name="item_saved">Item saved successfully!</string>
+    <string name="error_no_image">Please select or capture an image</string>
+    <string name="error_no_name">Please enter an item name</string>
+
+    <!-- Outfit Screen -->
+    <string name="outfits_empty">No outfits yet. Create your first outfit!</string>
+    <string name="create_outfit">Create Outfit</string>
+    <string name="outfit_name">Outfit Name</string>
+    <string name="suggest_outfits">Suggest Outfits</string>
+    <string name="my_outfits">My Outfits</string>
+
+    <!-- General -->
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="favorite">Favorite</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="camera_permission_required">Camera permission is required to take photos</string>
+    <string name="storage_permission_required">Storage permission is required to access photos</string>
+</resources>
